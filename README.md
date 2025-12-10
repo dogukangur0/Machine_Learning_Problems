@@ -1,0 +1,1 @@
+- 📚 Social Media Mental Health Indicators Dataset | [Dataset](https://www.kaggle.com/datasets/sonalshinde123/social-media-mental-health-indicators-dataset)
