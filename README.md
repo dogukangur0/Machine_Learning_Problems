@@ -1,1 +1,2 @@
 - 📚 Social Media Mental Health Indicators Dataset | [Dataset](https://www.kaggle.com/datasets/sonalshinde123/social-media-mental-health-indicators-dataset)
+- 📚 CO2 Emission by Vehicles Dataset | [Dataset](https://www.kaggle.com/datasets/debajyotipodder/co2-emission-by-vehicles)
